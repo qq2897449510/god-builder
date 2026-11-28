@@ -1,0 +1,53 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://addons/god_builder/demo/demo.gd" id="1_demo"]
+[ext_resource type="Script" path="res://addons/god_builder/demo/demo_world.gd" id="2_world"]
+[ext_resource type="Script" path="res://addons/god_builder/god_mode.gd" id="3_god"]
+
+[sub_resource type="StandardMaterial3D" id="Mat_ground"]
+albedo_color = Color(0.38, 0.52, 0.28, 1)
+roughness = 0.95
+
+[sub_resource type="PlaneMesh" id="Plane_ground"]
+material = SubResource("Mat_ground")
+size = Vector2(200, 200)
+
+[sub_resource type="BoxShape3D" id="Shape_ground"]
+size = Vector3(200, 1, 200)
+
+[sub_resource type="CapsuleMesh" id="Capsule_player"]
+radius = 0.4
+height = 1.55
+
+[node name="GodBuilderDemo" type="Node3D"]
+script = ExtResource("1_demo")
+
+[node name="DemoWorld" type="Node3D" parent="."]
+script = ExtResource("2_world")
+
+[node name="GroundBody" type="StaticBody3D" parent="DemoWorld"]
+
+[node name="Mesh" type="MeshInstance3D" parent="DemoWorld/GroundBody"]
+mesh = SubResource("Plane_ground")
+
+[node name="Shape" type="CollisionShape3D" parent="DemoWorld/GroundBody"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+shape = SubResource("Shape_ground")
+
+[node name="Player" type="CharacterBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.78, 9)
+
+[node name="Mesh" type="MeshInstance3D" parent="Player"]
+mesh = SubResource("Capsule_player")
+
+[node name="Camera" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.94, 0.34, 0, -0.34, 0.94, 0, 2.6, 14)
+fov = 60.0
+current = true
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.86, 0.35, -0.37, 0, 0.73, 0.68, 0.51, -0.58, 0.63, 0, 20, 0)
+shadow_enabled = true
+
+[node name="GodBuilder" type="Node3D" parent="."]
+script = ExtResource("3_god")

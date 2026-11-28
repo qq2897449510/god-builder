@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3]
+
+[sub_resource type="StandardMaterial3D" id="Mat_wood"]
+albedo_color = Color(0.62, 0.44, 0.26, 1)
+roughness = 0.85
+
+[sub_resource type="BoxMesh" id="Box_2m"]
+material = SubResource("Mat_wood")
+size = Vector3(2, 2, 2)
+
+[node name="Box" type="Node3D"]
+
+[node name="Mesh" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+mesh = SubResource("Box_2m")

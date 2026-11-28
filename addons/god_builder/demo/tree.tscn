@@ -1,0 +1,31 @@
+[gd_scene load_steps=5 format=3]
+
+[sub_resource type="StandardMaterial3D" id="Mat_trunk"]
+albedo_color = Color(0.42, 0.3, 0.2, 1)
+roughness = 0.9
+
+[sub_resource type="StandardMaterial3D" id="Mat_leaf"]
+albedo_color = Color(0.32, 0.55, 0.24, 1)
+roughness = 0.8
+cull_mode = 2
+
+[sub_resource type="CylinderMesh" id="Trunk"]
+material = SubResource("Mat_trunk")
+top_radius = 0.22
+bottom_radius = 0.32
+height = 2.4
+
+[sub_resource type="SphereMesh" id="Leaf"]
+material = SubResource("Mat_leaf")
+radius = 1.0
+height = 2.0
+
+[node name="Tree" type="Node3D"]
+
+[node name="Trunk" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, 0)
+mesh = SubResource("Trunk")
+
+[node name="Leaf" type="MeshInstance3D" parent="."]
+transform = Transform3D(2.6, 0, 0, 0, 2.2, 0, 0, 0, 2.6, 0, 3.6, 0)
+mesh = SubResource("Leaf")

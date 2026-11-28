@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "note": "God Builder 模型目录模板：把 path 换成你自己的 res:// 资源（GLB/GLTF/OBJ/tscn）。h=目标高度(米)，solid=是否加碰撞，walk=是否用三角面碰撞（可走上屋顶），fit=height/foot/none。",
+  "categories": [
+    {
+      "id": "demo", "label": "示例模型",
+      "items": [
+        {"id": "demo_box", "label": "木箱 2m", "path": "res://addons/god_builder/demo/box.tscn", "h": 2.0, "solid": true},
+        {"id": "demo_pillar", "label": "石柱 3m", "path": "res://addons/god_builder/demo/pillar.tscn", "h": 3.0, "solid": true},
+        {"id": "demo_tree", "label": "示例树 5m", "path": "res://addons/god_builder/demo/tree.tscn", "h": 5.0, "solid": true}
+      ]
+    }
+  ]
+}
