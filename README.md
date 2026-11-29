@@ -1,6 +1,6 @@
 # God Builder · 游戏上帝模式
 
-手机友好的游戏内建造模式，给 Godot 4.7 用的开源插件（MIT）。
+手机友好的游戏内建造模式，给 Godot 4.7 用的开源插件（ISC）。
 
 在游戏里直接俯视摆放建筑、植被、道具：单指拖落点、点一下选中、双指平移、捏合缩放。
 不用退出游戏，也不用打开编辑器。
@@ -62,13 +62,13 @@ func height_at(x: float, z: float) -> float:
 
 ## License
 
-MIT。demo 里的模型是 Godot 内置几何体；目录里引用的第三方资产请自行遵守其许可（CC0/CC-BY）。
+ISC。demo 里的模型是 Godot 内置几何体；目录里引用的第三方资产请自行遵守其许可（CC0/CC-BY）。
 
 ---
 
 ## English
 
-God Builder is a mobile-friendly in-game placement/god-mode addon for Godot 4.7 (MIT).
+God Builder is a mobile-friendly in-game placement/god-mode addon for Godot 4.7 (ISC).
 Tap to place or select, drag to move the cursor, two-finger pan, pinch to zoom; catalog pages at the
 bottom, adjust panel on the right. It saves to `user://god_builder_layout.json` and ships no third-party assets.
 

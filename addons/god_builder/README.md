@@ -91,5 +91,5 @@ func height_at(x: float, z: float) -> float:   # 必须：地面高度
 
 ## License
 
-MIT，见 `LICENSE`。**本仓库不附带任何模型资产**；`demo/` 里的箱子/石柱/树是代码生成的几何体。
+ISC，见 `LICENSE`。**本仓库不附带任何模型资产**；`demo/` 里的箱子/石柱/树是代码生成的几何体。
 如果你在目录里引用了第三方模型，请自行遵守其许可（CC0 / CC-BY 等）。

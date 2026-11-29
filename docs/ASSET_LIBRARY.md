@@ -14,7 +14,7 @@
 | Category | Tools |
 | Title | God Builder · 游戏上帝模式 |
 | Version | Godot 4.x |
-| License | MIT |
+| License | ISC（该表单列表没有 MIT，ISC 与 MIT 等价） |
 | Repository | `https://github.com/<你>/god-builder` |
 | Issues | `https://github.com/<你>/god-builder/issues` |
 | Icon URL | `https://raw.githubusercontent.com/<你>/god-builder/main/icon.png` |
@@ -25,7 +25,7 @@
 ```
 [b]God Builder · 游戏上帝模式[/b]
 
-手机友好的游戏内建造模式，给 Godot 4.7 用的开源插件（MIT）。
+手机友好的游戏内建造模式，给 Godot 4.7 用的开源插件（ISC）。
 
 在游戏里直接俯视摆放建筑、植被、道具：单指拖落点、点一下选中、双指平移、捏合缩放。
 
@@ -46,7 +46,7 @@
 宿主 world 只需实现 height_at(x, z) -> float，其余接口可选。
 模型目录 god_catalog.json 自己填，不附带任何第三方资产。
 
-[b]许可[/b] MIT
+[b]许可[/b] ISC
 ```
 
 ## 审核注意
